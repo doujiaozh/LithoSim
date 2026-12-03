@@ -1,6 +1,9 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24719704.svg)](https://doi.org/10.5281/zenodo.24719704)
 [![Bilibili](https://img.shields.io/badge/Bilibili-%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-blue)](https://b23.tv/6Aaji7S)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24719704.svg)](https://doi.org/10.5281/zenodo.24719704)
+[![Bilibili](https://img.shields.io/badge/Bilibili-%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-blue)](https://b23.tv/6Aaji7S)
+
 # LithoSim — 全链路半导体光刻仿真引擎（教学/科研缩比模型）
 
 LithoSim 是一个完全由 **Python + NumPy** 实现的轻量光刻仿真框架，覆盖从
