@@ -1,0 +1,16 @@
+__pycache__/ 
+*.mp4 
+*.wav 
+*.mp3 
+build_cinematic/out/ 
+build_cinematic/final_check/ 
+build_cinematic/preview/ 
+embedded/out/ 
+build_cinematic/preview/ 
+build_cinematic/final_check/ 
+build_cinematic/out/ 
+embedded/build/ 
+*.exe 
+*.o 
+*.elf 
+*.bin 

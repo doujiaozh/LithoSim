@@ -1,0 +1,6 @@
+# Runtime dependencies
+numpy>=1.24
+matplotlib>=3.7
+
+# Test runner (also available through: pip install -e .[test])
+pytest>=7.4
